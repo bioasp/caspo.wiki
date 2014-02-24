@@ -35,7 +35,7 @@ When installing **caspo**, the following required python libraries will be autom
 * [pydot](https://code.google.com/p/pydot/)
 
 ## Usage
-Once **caspo** is installed, you must have the `caspo` command-line tool on your system PATH:
+Once **caspo** is installed, you will have the `caspo` command-line tool on your system PATH:
 ```
 $ caspo --help
 usage: caspo [-h] [--quiet] [--out O] [--version]
