@@ -54,7 +54,7 @@ caspo subcommands:
 
   {control,analyze,design,visualize,learn}
 ```
-The _runtime_ requirements depends on which subcommands you are interested on. Nevertheless, the recommended setup to cover all use subcommands would be to install:
+The _runtime_ requirements depends on which subcommands you are interested on. Nevertheless, the recommended setup to cover all available subcommands would be to install:
 
 * [clingo >= 4.3.0 (with Lua)](https://sourceforge.net/projects/potassco/files/clingo/)
 * [gringo >= 4.3.0](https://sourceforge.net/projects/potassco/files/gringo/)
