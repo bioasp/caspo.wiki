@@ -20,15 +20,34 @@ If you do not have **pip** installed on your system, you only need to download [
 $ python get-pip.py
 ```
 
-Note that you may need either administrator access or a [virtual environment](http://www.virtualenv.org/).
-
-Alternatively, you can download the sources of **caspo** and run:
+Alternatively, you can download the sources of **caspo** and after unpacking run:
 
 ```
 $ python setup.py install
 ```
+Note that you may need either administrator access or a [virtual environment](http://www.virtualenv.org/).
 
 ## Usage
+Once **caspo** is installed, you must have the `caspo` command-line tool on your system PATH:
+```
+$ caspo --help
+usage: caspo [-h] [--quiet] [--out O] [--version]
+             {control,analyze,design,visualize,learn} ...
+
+Reasoning on the response of logical signaling networks with Answer Set Programming
+
+optional arguments:
+  -h, --help            show this help message and exit
+  --quiet               do not print anything to standard output
+  --out O               output directory path (Default to current directory)
+  --version             show program's version number and exit
+
+caspo subcommands:
+  for specific help on each subcommand use: caspo {cmd} --help
+
+  {control,analyze,design,visualize,learn}
+```
+
 The _runtime_ requirements depends on which subcommands are you interested on. For either `caspo learn` or `caspo analyze` you only need to install:
 
 * [clingo >= 4.3.0](https://sourceforge.net/projects/potassco/files/clingo/)
