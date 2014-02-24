@@ -79,8 +79,7 @@ License GPLv2+: GNU GPL version 2 or later <http://gnu.org/licenses/gpl.html>
 clasp is free software: you are free to change and redistribute it.
 There is NO WARRANTY, to the extent permitted by law.
 ```
-
-Alternatively, if `clingo` is not available on the system PATH you need to use the corresponding subcommand with `--clingo PATH-TO-CLINGO-BIN`. Run `caspo {cmd} --help` for more details on the arguments for each subcommand.
+Alternatively, if `clingo` is not available on the system PATH you need to use the corresponding subcommand with `--clingo PATH-TO-CLINGO-BIN`. Run `caspo {cmd} --help` or follow the links below for more details on the arguments for each subcommand.
 
 If you are planning to run `caspo design`, then you need to make sure that `clingo` is installed with support for `Lua` scripting language.
 
@@ -99,3 +98,10 @@ In order to run `caspo control`, you need to install:
 * [hclasp](https://sourceforge.net/projects/potassco/files/hclasp/)
 
 Note that both, `gringo` and `clingo` are available in [Debian](http://www.debian.org), [Ubuntu](http://www.ubuntu.com), [Arch Linux (AUR)](https://aur.archlinux.org/) and [Mac OS X (homebrew)](http://brew.sh/).
+
+### More details about caspo subcommands
+* [learn](caspo-learn)
+* [analyze](caspo-analyze)
+* [design](caspo-design)
+* [control](caspo-control)
+* [visualize](caspo-visualize)
