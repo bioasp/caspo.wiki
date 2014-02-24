@@ -6,7 +6,7 @@ Here you will find all the required information to install and use **caspo**.
 
 
 ### Using **caspo**
-The _runtime_ requirements depends on which subcommands are you interested on. For either `caspo learn` or `caspo analyze` you need to install:
+The _runtime_ requirements depends on which subcommands are you interested on. For either `caspo learn` or `caspo analyze` you only need to install:
 
 * [clingo >= 4.3.0](https://sourceforge.net/projects/potassco/files/clingo/)
 
