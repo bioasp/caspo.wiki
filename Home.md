@@ -4,9 +4,9 @@ Here you will find all the required information to install and use **caspo**.
 
 ## Install
 ### Pre-requisites
-* python-dev
-* Xcode (Mac)
-* Graphviz
+* python-dev 
+* [Graphviz](http://www.graphviz.org/)
+* For Mac OS X users: [Xcode](https://developer.apple.com/xcode/). To install or upgrade command line tool for xcode, you may want to run `xcode-select --install`
 
 You can install **caspo** simply by running:
 
