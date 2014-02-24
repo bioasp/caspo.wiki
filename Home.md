@@ -4,8 +4,8 @@ Here you will find all the required information to install and use **caspo**.
 
 ## Install
 ### Pre-requisites
-* python-dev 
 * [Graphviz](http://www.graphviz.org/)
+* For Linux users: python-dev
 * For Mac OS X users: [Xcode](https://developer.apple.com/xcode/). To install or upgrade command line tool for xcode, you may want to run `xcode-select --install`
 
 You can install **caspo** simply by running:
@@ -22,7 +22,7 @@ $ python get-pip.py
 
 Note that you may need either administrator access or a [virtual environment](http://www.virtualenv.org/).
 
-Alternatively, you can download the sources and run:
+Alternatively, you can download the sources of **caspo** and run:
 
 ```
 $ python setup.py install
