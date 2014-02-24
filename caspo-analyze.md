@@ -1,1 +1,1 @@
-# analyze subcommand
+# About the analyze subcommand
