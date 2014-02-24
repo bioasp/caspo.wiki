@@ -79,6 +79,13 @@ If you are planning to run `caspo design`, then you need to make sure that `clin
 
 * [Lua](http://www.lua.org/)
 
+You can make sure of this by looking for:
+```
+libgringo version 4.3.0
+Configuration: with Python 2.7.5, with Lua 5.2.3
+```
+on the result from `clingo --version`.
+
 In order to run `caspo control`, you need to install:
 
 * [gringo >= 4.3.0](https://sourceforge.net/projects/potassco/files/gringo/)
