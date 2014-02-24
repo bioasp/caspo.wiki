@@ -14,7 +14,7 @@ If you are planning to run `caspo design`, then you need to make sure that the `
 
 * [Lua](http://www.lua.org/)
 
-In order to run `caspo control`, we need to install:
+In order to run `caspo control`, you need to install:
 
 * [gringo >= 4.3.0](https://sourceforge.net/projects/potassco/files/gringo/)
 * [hclasp](https://sourceforge.net/projects/potassco/files/hclasp/)
