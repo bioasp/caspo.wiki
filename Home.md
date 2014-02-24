@@ -27,7 +27,7 @@ $ python setup.py install
 ```
 Note that you may need either administrator access or a [virtual environment](http://www.virtualenv.org/).
 
-When installing **caspo**, the following required python libraries will be automatically installed:
+When installing **caspo**, the following required python libraries will be automatically installed as well:
 * [pyzcasp](https://github.com/svidela/pyzcasp/)
 * [numpy](http://www.numpy.org/)
 * [networkx](http://networkx.github.io/)
