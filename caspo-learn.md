@@ -1,1 +1,1 @@
-# learn subcommand
+# About the learn subcommand
