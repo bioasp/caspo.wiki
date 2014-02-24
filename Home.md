@@ -52,6 +52,29 @@ The _runtime_ requirements depends on which subcommands are you interested on. F
 
 * [clingo >= 4.3.0](https://sourceforge.net/projects/potassco/files/clingo/)
 
+By default **caspo** will look for `clingo` on the system PATH, hence before running **caspo** you should check for the following:
+```
+$ clingo --version
+clingo version 4.3.0
+Address model: 64-bit
+
+libgringo version 4.3.0
+Configuration: with Python 2.7.5, with Lua 5.2.3
+Copyright (C) Roland Kaminski
+License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>
+Gringo is free software: you are free to change and redistribute it.
+There is NO WARRANTY, to the extent permitted by law.
+
+libclasp version 3.0.1
+Configuration: WITH_THREADS=1 (Intel TBB version 4.0)
+Copyright (C) Benjamin Kaufmann
+License GPLv2+: GNU GPL version 2 or later <http://gnu.org/licenses/gpl.html>
+clasp is free software: you are free to change and redistribute it.
+There is NO WARRANTY, to the extent permitted by law.
+```
+
+Alternatively, if `clingo` is not available on the system PATH you need to use **caspo** with `--clingo PATH-TO-CLINGO-BIN`
+
 If you are planning to run `caspo design`, then you need to make sure that `clingo` is installed with support for `Lua` scripting language.
 
 * [Lua](http://www.lua.org/)
