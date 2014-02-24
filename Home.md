@@ -19,4 +19,4 @@ In order to run `caspo control`, we need to install:
 * [gringo >= 4.3.0](https://sourceforge.net/projects/potassco/files/gringo/)
 * [hclasp](https://sourceforge.net/projects/potassco/files/hclasp/)
 
-Note that both, `gringo` and `clingo` are available in [Debian](www.debian.org), [Ubuntu](www.ubuntu.com), [Arch Linux (AUR)](https://aur.archlinux.org/) using `apt-get`, and [Mac OS X (homebrew)](http://brew.sh/).
+Note that both, `gringo` and `clingo` are available in [Debian](http://www.debian.org), [Ubuntu](http://www.ubuntu.com), [Arch Linux (AUR)](https://aur.archlinux.org/) using `apt-get`, and [Mac OS X (homebrew)](http://brew.sh/).
