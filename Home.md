@@ -27,6 +27,13 @@ $ python setup.py install
 ```
 Note that you may need either administrator access or a [virtual environment](http://www.virtualenv.org/).
 
+When installing **caspo**, the following required python libraries will be automatically installed:
+* [pyzcasp](https://github.com/svidela/pyzcasp/)
+* [numpy](http://www.numpy.org/)
+* [networkx](http://networkx.github.io/)
+* [pyparsing](http://pyparsing.wikispaces.com/)
+* [pydot](https://code.google.com/p/pydot/)
+
 ## Usage
 Once **caspo** is installed, you must have the `caspo` command-line tool on your system PATH:
 ```
