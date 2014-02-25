@@ -43,20 +43,20 @@ Once **caspo** is installed, you will have the `caspo` command-line tool on your
 ```
 $ caspo --help
 usage: caspo [-h] [--quiet] [--out O] [--version]
-             {control,analyze,design,visualize,learn} ...
+             {control,visualize,design,learn,test,analyze} ...
 
 Reasoning on the response of logical signaling networks with Answer Set Programming
 
 optional arguments:
   -h, --help            show this help message and exit
   --quiet               do not print anything to standard output
-  --out O               output directory path (Default to current directory)
+  --out O               output directory path (Default to './out')
   --version             show program's version number and exit
 
 caspo subcommands:
   for specific help on each subcommand use: caspo {cmd} --help
 
-  {control,analyze,design,visualize,learn}
+  {control,visualize,design,learn,test,analyze}
 ```
 The _runtime_ requirements depends on which subcommands you are interested on. Nevertheless, the recommended setup to cover all available subcommands would be to install:
 
@@ -64,9 +64,9 @@ The _runtime_ requirements depends on which subcommands you are interested on. N
 * [gringo >= 4.3.0](https://sourceforge.net/projects/potassco/files/gringo/)
 * [hclasp](https://sourceforge.net/projects/potassco/files/hclasp/)
 
-Note that both, `gringo` and `clingo` are available in [Debian](http://www.debian.org), [Ubuntu](http://www.ubuntu.com), [Arch Linux (AUR)](https://aur.archlinux.org/) and [Mac OS X (homebrew)](http://brew.sh/). Moreover, depending on your system pre-compiled binaries might be available in the links above.
+Note that both, `gringo` and `clingo` are available in [Debian](http://www.debian.org), [Ubuntu](http://www.ubuntu.com), [Arch Linux (AUR)](https://aur.archlinux.org/) and [Mac OS X (homebrew)](http://brew.sh/). Moreover, depending on your system, pre-compiled binaries might be available in the links above.
 
-By default **caspo** subcommands will look for `clingo`, `gringo` or `hclasp` on the system PATH, hence before running **caspo** you should check for the following:
+By default **caspo** subcommands will look for either `clingo`, `gringo` or `hclasp` on the system PATH, hence before running **caspo** you should check for the following:
 ```
 $ clingo --version
 clingo version 4.3.0
@@ -87,6 +87,72 @@ clasp is free software: you are free to change and redistribute it.
 There is NO WARRANTY, to the extent permitted by law.
 ```
 Alternatively, if `clingo` is not available on the system PATH you need to use the corresponding subcommand with `--clingo PATH-TO-CLINGO-BIN` (analogously with `--gringo` and `--hclasp`). Run `caspo {cmd} --help` or follow the links below for more details on the arguments for each subcommand.
+
+In order to test that **caspo** is fully functional, you can run the special subcommand `test` using different test cases:
+```
+$ caspo test --help
+usage: caspo test [-h] [--clingo C] [--gringo G] [--hclasp H]
+                  [--testcase {Toy,LiverToy,LiverDREAM,ExtLiver}]
+
+optional arguments:
+  -h, --help            show this help message and exit
+  --clingo C            clingo solver binary (Default to 'clingo')
+  --gringo G            gringo grounder binary (Default to 'gringo')
+  --hclasp H            hclasp solver binary (Default to 'hclasp')
+  --testcase {Toy,LiverToy,LiverDREAM,ExtLiver} testcase name
+```
+If no test case is provided the _Toy_ test case is used:
+```
+$ caspo test
+Testing caspo subcommands using test case Toy.
+
+Copying files for running tests:
+	Prior knowledge network: pkn.sif
+	Phospho-proteomics dataset: dataset.csv
+	Intervention scenarios: scenarios.csv
+
+Running caspo learn...
+
+Wrote out/networks.csv
+
+Running caspo control...
+
+Wrote out/strategies.csv
+
+Running caspo analyze...
+
+Wrote out/networks-stats.csv
+Wrote out/networks-mse.csv
+
+Searching input-output behaviors... 3 behaviors have been found over 5 logical networks.
+
+Wrote out/behaviors.csv
+Wrote out/behaviors-mse-len.csv
+Wrote out/variances.csv
+Wrote out/core.csv
+Wrote out/strategies-stats.csv
+Wrote out/summary.txt
+
+caspo analytics summary
+=======================
+Total Boolean logic networks: 5
+Total I/O Boolean logic behaviors: 3
+Weighted MSE: 0.1100
+Core predictions: 87.50%
+Total intervention strategies: 3
+
+Running caspo design...
+
+Wrote out/opt-design.csv
+
+Running caspo visualize...
+
+Wrote out/pkn.dot
+Wrote out/network-1.dot to out/network-5.dot
+Wrote out/networks-union.dot
+Wrote out/strategies.dot
+```
+Once the test has finished, you will find all the resulting files in the output directory.
 
 For either `caspo learn` or `caspo analyze` you only need to install:
 
