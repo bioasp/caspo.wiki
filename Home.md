@@ -8,10 +8,13 @@ Here you will find all the required information to install and use **caspo**.
 * For Linux users: python-dev
 * For Mac OS X users: [Xcode](https://developer.apple.com/xcode/). To install or upgrade command line tool for xcode, you may want to run `xcode-select --install`
 
-You can install **caspo** simply by running:
-
+You can install **caspo** from [pypi](https://pypi.python.org/pypi/caspo) by running:
 ```
 $ pip install caspo
+```
+or from GitHub repository by running:
+```
+pip install git+git://github.com/bioasp/caspo
 ```
 
 If you do not have **pip** installed on your system, you only need to download [get-pip.py](https://raw.github.com/pypa/pip/master/contrib/get-pip.py). Then run the following:
@@ -25,6 +28,7 @@ Alternatively, you can download the sources of **caspo** and after unpacking run
 ```
 $ python setup.py install
 ```
+
 Note that you may need either administrator access or a [virtual environment](http://www.virtualenv.org/).
 
 When installing **caspo**, the following required python libraries will be automatically installed as well:
