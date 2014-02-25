@@ -62,11 +62,7 @@ The _runtime_ requirements depends on which subcommands you are interested on. N
 
 Note that both, `gringo` and `clingo` are available in [Debian](http://www.debian.org), [Ubuntu](http://www.ubuntu.com), [Arch Linux (AUR)](https://aur.archlinux.org/) and [Mac OS X (homebrew)](http://brew.sh/). Moreover, depending on your system pre-compiled binaries might be available in the links above.
 
-For either `caspo learn` or `caspo analyze` you only need to install:
-
-* [clingo >= 4.3.0](https://sourceforge.net/projects/potassco/files/clingo/)
-
-By default **caspo** will look for `clingo` on the system PATH, hence before running **caspo** you should check for the following:
+By default **caspo** subcommands will look for `clingo`, `gringo` or `hclasp` on the system PATH, hence before running **caspo** you should check for the following:
 ```
 $ clingo --version
 clingo version 4.3.0
@@ -86,7 +82,11 @@ License GPLv2+: GNU GPL version 2 or later <http://gnu.org/licenses/gpl.html>
 clasp is free software: you are free to change and redistribute it.
 There is NO WARRANTY, to the extent permitted by law.
 ```
-Alternatively, if `clingo` is not available on the system PATH you need to use the corresponding subcommand with `--clingo PATH-TO-CLINGO-BIN`. Run `caspo {cmd} --help` or follow the links below for more details on the arguments for each subcommand.
+Alternatively, if `clingo` is not available on the system PATH you need to use the corresponding subcommand with `--clingo PATH-TO-CLINGO-BIN` (analogously with `--gringo` and `--hclasp`). Run `caspo {cmd} --help` or follow the links below for more details on the arguments for each subcommand.
+
+For either `caspo learn` or `caspo analyze` you only need to install:
+
+* [clingo >= 4.3.0](https://sourceforge.net/projects/potassco/files/clingo/)
 
 If you are planning to run `caspo design`, then you need to make sure that `clingo` is installed with support for `Lua` scripting language.
 
