@@ -8,7 +8,12 @@ Here you will find all the required information to install and use **caspo**.
 * For Linux users: python-dev
 * For Mac OS X users: [Xcode](https://developer.apple.com/xcode/). To install or upgrade command line tool for xcode, you may want to run `xcode-select --install`
 
-You can install **caspo** from [pypi](https://pypi.python.org/pypi/caspo) by running:
+If you have installed a version of **caspo** previous to series 2, we strongly recommend you to uninstall it first. You can do this with:
+```
+pip uninstall caspo
+```
+
+Next, you can install **caspo** from [pypi](https://pypi.python.org/pypi/caspo) by running:
 ```
 $ pip install caspo
 ```
