@@ -10,7 +10,7 @@ Here you will find all the required information to install and use **caspo**.
 
 If you have installed a version of **caspo** previous to series 2, we strongly recommend you to uninstall it first. You can do this with:
 ```
-pip uninstall caspo
+$ pip uninstall caspo
 ```
 
 Next, you can install **caspo** from [pypi](https://pypi.python.org/pypi/caspo) by running:
