@@ -13,11 +13,19 @@ If you have installed a version of **caspo** previous to series 2, we strongly r
 $ pip uninstall caspo
 ```
 
-Next, you can install **caspo** from [pypi](https://pypi.python.org/pypi/caspo) by running:
+**caspo** relies on the following python libraries:
+* [numpy](http://www.numpy.org/)
+* [networkx](http://networkx.github.io/)
+* [pyparsing](http://pyparsing.wikispaces.com/)
+* [pydot](https://code.google.com/p/pydot/)
+* [pyzcasp](https://github.com/svidela/pyzcasp/)
+
+All these packages will be automatically installed except for **pyzcasp** which must installed manually (a release in pypi is planned soon) using :
 ```
-$ pip install caspo
+pip install git+git://github.com/svidela/pyzcasp
 ```
-or from GitHub repository by running:
+
+Next, you can install **caspo** from GitHub repository by running:
 ```
 pip install git+git://github.com/bioasp/caspo
 ```
@@ -35,13 +43,6 @@ $ python setup.py install
 ```
 
 Note that you may need either administrator access or a [virtual environment](http://www.virtualenv.org/).
-
-When installing **caspo**, the following required python libraries will be automatically installed as well:
-* [pyzcasp](https://github.com/svidela/pyzcasp/)
-* [numpy](http://www.numpy.org/)
-* [networkx](http://networkx.github.io/)
-* [pyparsing](http://pyparsing.wikispaces.com/)
-* [pydot](https://code.google.com/p/pydot/)
 
 ## Usage
 Once **caspo** is installed, you will have the `caspo` command-line tool on your system PATH:
