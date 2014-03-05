@@ -13,19 +13,14 @@ If you have installed a version of **caspo** previous to series 2, we strongly r
 $ pip uninstall caspo
 ```
 
-**caspo** relies on the following python libraries:
+**caspo** relies on the following python libraries which will be automatically installed:
 * [numpy](http://www.numpy.org/)
 * [networkx](http://networkx.github.io/)
 * [pyparsing](http://pyparsing.wikispaces.com/)
 * [pydot](https://code.google.com/p/pydot/)
 * [pyzcasp](https://github.com/svidela/pyzcasp/)
 
-All these packages will be automatically installed except for **pyzcasp** which must installed manually (a release in pypi is planned soon) using :
-```
-pip install git+git://github.com/svidela/pyzcasp
-```
-
-Next, you can install **caspo** from GitHub repository by running:
+You can install **caspo** from GitHub repository by running:
 ```
 pip install git+git://github.com/bioasp/caspo
 ```
