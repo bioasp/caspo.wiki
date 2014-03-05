@@ -18,7 +18,7 @@ $ pip uninstall caspo
 * [networkx](http://networkx.github.io/)
 * [pyparsing](http://pyparsing.wikispaces.com/)
 * [pydot](https://code.google.com/p/pydot/)
-* [pyzcasp](https://github.com/svidela/pyzcasp/)
+* [pyzcasp](http://pypi.python.org/pypi/pyzcasp)
 
 You can install **caspo** from GitHub repository by running:
 ```
