@@ -14,7 +14,7 @@ $ pip uninstall caspo
 ```
 
 **caspo** relies on the following python libraries which will be automatically installed:
-* [numpy](http://www.numpy.org/): on Windows it must be installed beforehand using the corresponding [pre-built installers](http://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy)
+* [numpy](http://www.numpy.org/): on Windows it must be installed beforehand using the corresponding [pre-built installer](http://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy)
 * [networkx](http://networkx.github.io/)
 * [pyparsing](http://pyparsing.wikispaces.com/)
 * [pydot](https://code.google.com/p/pydot/)
