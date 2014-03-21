@@ -5,7 +5,7 @@ Here you will find all the required information to install and use **caspo**.
 ## Install
 ### Pre-requisites
 * [Graphviz](http://www.graphviz.org/)
-* For Linux users: python-dev
+* For Linux users: python-devel
 * For Mac OS X users: [Xcode](https://developer.apple.com/xcode/). To install or upgrade command line tool for xcode, you may want to run `xcode-select --install`
 
 If you have installed a version of **caspo** previous to series 2, we strongly recommend you to uninstall it first. You can do this with:
@@ -14,7 +14,7 @@ $ pip uninstall caspo
 ```
 
 **caspo** relies on the following python libraries which will be automatically installed:
-* [numpy](http://www.numpy.org/)
+* [numpy](http://www.numpy.org/): on Windows it must be installed beforehand using the corresponding [pre-built installers](http://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy)
 * [networkx](http://networkx.github.io/)
 * [pyparsing](http://pyparsing.wikispaces.com/)
 * [pydot](https://code.google.com/p/pydot/)
