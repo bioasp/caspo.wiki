@@ -29,7 +29,7 @@ $ yum install python-devel
 $ xcode-select --install
 ```
 
-### Install
+## Install
 The easiest way to install **caspo** is by using [pip](http://pip.readthedocs.org/). If you don't have it yet, download the script [get-pip.py](https://raw.github.com/pypa/pip/master/contrib/get-pip.py)
 ```
 $ python get-pip.py
