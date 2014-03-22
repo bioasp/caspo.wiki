@@ -9,8 +9,8 @@ Here you will find all the required information to install and use **caspo**.
 
 You may want to add `C:\Python27` and `C:\Python27\Scripts` to the system PATH. Also, you may want to check out [Enthought Python Distribution (EPD)](https://www.enthought.com).
 
-### Ubuntu 12.04 LTS
-Due to version conflicts (on the python package zope.interface), it is mandatory to use a [virtual environment](http://www.virtualenv.org/) in Ubuntu 12.04.
+### Ubuntu
+Due to version conflicts (on the python package zope.interface), it is mandatory to use a [virtual environment](http://www.virtualenv.org/) in Ubuntu.
 ```
 $ apt-get install python-dev python-pip python-virtualenv
 $ virtualenv caspo-env
