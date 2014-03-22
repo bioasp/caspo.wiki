@@ -2,42 +2,48 @@ Welcome to the **caspo** wiki!
 
 Here you will find all the required information to install and use **caspo**.
 
-## Install
-### Pre-requisites
-* All users: [Python](https://www.python.org/) [Graphviz](http://www.graphviz.org/)
-* For Linux users (e.g. via apt-get or yum): build-essential python-dev (apt-get) python-devel (yum) 
-* For Mac OS X users: [Xcode](https://developer.apple.com/xcode/). To install or upgrade command line tool for xcode, you may want to run `xcode-select --install`
+## Pre-requisites
+### Windows
+* [Python](https://www.python.org/download/releases/2.7.6)
+* [numpy](http://www.numpy.org/): using the corresponding [pre-built installer] (http://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy)
 
-If you have installed a version of **caspo** previous to series 2, we strongly recommend you to uninstall it first. You can do this with:
-```
-$ pip uninstall caspo
-```
+You may want to add `C:\Python27` and `C:\Python27\Scripts` to the system PATH. Also, you may want to check out [Enthought Python Distribution (EPD)](https://www.enthought.com).
 
-**caspo** relies on the following python libraries which will be automatically installed:
-* [numpy](http://www.numpy.org/): on Windows it must be installed beforehand using the corresponding [pre-built installer](http://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy) or using [Enthought Python Distribution (EPD)](https://www.enthought.com)
-* [networkx](http://networkx.github.io/)
-* [pyparsing](http://pyparsing.wikispaces.com/)
-* [pydot](https://code.google.com/p/pydot/)
-* [pyzcasp](http://pypi.python.org/pypi/pyzcasp)
-
-You can install **caspo** from GitHub repository by running:
+### Ubuntu 12.04 LTS
+Due to version conflicts (on the python package zope.interface), it is mandatory to use a [virtual environment](http://www.virtualenv.org/) in Ubuntu 12.04.
 ```
-pip install git+git://github.com/bioasp/caspo
+$ apt-get install python-dev python-pip python-virtualenv
+$ virtualenv caspo-env
+```
+Next, you need to make sure of using always `python` or `pip` located in `caspo-env/bin/`
+
+### Fedora
+```
+$ yum install python-devel
 ```
 
-If you do not have **pip** installed on your system, you only need to download [get-pip.py](https://raw.github.com/pypa/pip/master/contrib/get-pip.py) (on Ubuntu, you can also use: apt-get install python-pip). Then run the following:
+### Mac OSX
+* [Xcode](https://developer.apple.com/xcode/)
+* Command Line Tools
+```
+$ xcode-select --install
+```
 
+### Install
+The easiest way to install **caspo** is by using [pip](http://pip.readthedocs.org/). If you don't have it yet, download the script [get-pip.py](https://raw.github.com/pypa/pip/master/contrib/get-pip.py)
 ```
 $ python get-pip.py
 ```
+If you are using Fedora you can use `yum install python-pip`. If you are using Ubuntu you must use `pip` located in the virtual environment.
 
-Alternatively, you can download the sources of **caspo** and after unpacking run (on Ubuntu, beforehand you need to run: apt-get install python-numpy):
-
+If you have installed a version of **caspo** previous to series 2, we strongly recommend you to uninstall it first. You may do this by running:
 ```
-$ python setup.py install
+$ pip uninstall caspo
 ```
- 
-Note that you may need either administrator access or a [virtual environment](http://www.virtualenv.org/).
+Next, you can install **caspo** from GitHub repository by running (you need to have `git` installed, not release in pypi yet):
+```
+$ pip install git+git://github.com/bioasp/caspo
+```
 
 ## Usage
 Once **caspo** is installed, you will have the `caspo` command-line tool on your system PATH:
