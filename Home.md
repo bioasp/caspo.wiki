@@ -4,8 +4,8 @@ Here you will find all the required information to install and use **caspo**.
 
 ## Install
 ### Pre-requisites
-* [Graphviz](http://www.graphviz.org/)
-* For Linux users: python-devel
+* All users: [Python](https://www.python.org/) [Graphviz](http://www.graphviz.org/)
+* For Linux users (e.g. via apt-get or yum): build-essential python-dev (apt-get) python-devel (yum) 
 * For Mac OS X users: [Xcode](https://developer.apple.com/xcode/). To install or upgrade command line tool for xcode, you may want to run `xcode-select --install`
 
 If you have installed a version of **caspo** previous to series 2, we strongly recommend you to uninstall it first. You can do this with:
@@ -14,7 +14,7 @@ $ pip uninstall caspo
 ```
 
 **caspo** relies on the following python libraries which will be automatically installed:
-* [numpy](http://www.numpy.org/): on Windows it must be installed beforehand using the corresponding [pre-built installer](http://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy)
+* [numpy](http://www.numpy.org/): on Windows it must be installed beforehand using the corresponding [pre-built installer](http://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy) or using [Enthought Python Distribution (EPD)](https://www.enthought.com)
 * [networkx](http://networkx.github.io/)
 * [pyparsing](http://pyparsing.wikispaces.com/)
 * [pydot](https://code.google.com/p/pydot/)
@@ -25,18 +25,18 @@ You can install **caspo** from GitHub repository by running:
 pip install git+git://github.com/bioasp/caspo
 ```
 
-If you do not have **pip** installed on your system, you only need to download [get-pip.py](https://raw.github.com/pypa/pip/master/contrib/get-pip.py). Then run the following:
+If you do not have **pip** installed on your system, you only need to download [get-pip.py](https://raw.github.com/pypa/pip/master/contrib/get-pip.py) (on Ubuntu, you can also use: apt-get install python-pip). Then run the following:
 
 ```
 $ python get-pip.py
 ```
 
-Alternatively, you can download the sources of **caspo** and after unpacking run:
+Alternatively, you can download the sources of **caspo** and after unpacking run (on Ubuntu, beforehand you need to run: apt-get install python-numpy):
 
 ```
 $ python setup.py install
 ```
-
+ 
 Note that you may need either administrator access or a [virtual environment](http://www.virtualenv.org/).
 
 ## Usage
