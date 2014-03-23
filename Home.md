@@ -32,11 +32,10 @@ $ xcode-select --install
 ```
 
 ## Install
-The easiest way to install **caspo** is by using [pip](http://pip.readthedocs.org/). If you don't have it yet, download the script [get-pip.py](https://raw.github.com/pypa/pip/master/contrib/get-pip.py)
+The easiest way to install **caspo** is by using [pip](http://pip.readthedocs.org/). If you are using Fedora you can use `yum install python-pip`. If you are using Ubuntu you must use `pip` located in the virtual environment. If you have installed EPD, `pip` should be available. If none of the previous applies and you don't have it yet, download the script [get-pip.py](https://raw.github.com/pypa/pip/master/contrib/get-pip.py)
 ```
 $ python get-pip.py
 ```
-If you are using Fedora you can use `yum install python-pip`. If you are using Ubuntu you must use `pip` located in the virtual environment. If you are using EPD `pip` is provided.
 
 If you have installed a version of **caspo** previous to series 2, we strongly recommend you to uninstall it first. You may do this by running:
 ```
