@@ -3,11 +3,11 @@ Welcome to the **caspo** wiki!
 Here you will find all the required information to install and use **caspo**.
 
 ## Pre-requisites
-Basically, you need to have a Python (2.7.x) environment working with or able to build, NumPy. Below, we provide instructions for most popular platforms. Also, you may want to try [Scientific Python distributions](http://www.scipy.org/install.html#scientific-python-distributions), which provide _out-of-the-box_ Python environments for scientific computing. In that case, some of the steps below may be omitted depending on the platform and what distribution have you installed.
+Basically, you need to have a Python (2.7.x) environment working with or able to build, NumPy. Below, we provide instructions for most popular platforms. Also, you may want to try some of the [Scientific Python distributions](http://www.scipy.org/install.html#scientific-python-distributions), which provide _out-of-the-box_ Python environments for scientific computing. In that case, some of the steps below may be omitted depending on the platform and what distribution have you installed.
 
 ### Windows
 * [Python](https://www.python.org/download/releases/2.7.6)
-* [numpy](http://www.numpy.org/): using the corresponding [pre-built installer] (http://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy)
+* [numpy](http://www.numpy.org/): using the corresponding [pre-built installer](http://www.scipy.org/install.html#individual-binary-and-source-packages)
 
 You may want to add `C:\Python27` and `C:\Python27\Scripts` to the system PATH.
 
