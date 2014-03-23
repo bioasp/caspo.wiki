@@ -5,6 +5,13 @@ Here you will find all the required information to install and use **caspo**.
 ## Pre-requisites
 Basically, you need to have a Python (2.7.x) environment working with or able to build, NumPy. Below, we provide instructions for most popular platforms. Also, you may want to try some of the [Scientific Python distributions](http://www.scipy.org/install.html#scientific-python-distributions), which provide _out-of-the-box_ Python environments for scientific computing. In that case, some of the steps below may be omitted depending on the platform and what distribution have you installed.
 
+### Cross-platform using [conda](http://conda.pydata.org/)
+Install conda using the corresponding [installer](http://conda.pydata.org/miniconda.html#miniconda), then run
+```
+$ conda create -n caspo-env numpy pip
+$ source activate caspo-env
+```
+and go to [Install](#install)
 ### Windows
 * [Python](https://www.python.org/download/releases/2.7.6)
 * [numpy](http://www.numpy.org/): using the corresponding [pre-built installer](http://www.scipy.org/install.html#individual-binary-and-source-packages)
@@ -32,7 +39,7 @@ $ xcode-select --install
 ```
 
 ## Install
-The easiest way to install **caspo** is by using [pip](http://pip.readthedocs.org/) (in the future we may provide support for alternative package managers, e.g. [conda](http://conda.pydata.org/)). If you are using Fedora you can use `yum install python-pip`. If you are using Ubuntu you must use `pip` located in the virtual environment. If you have installed some Scientific Python distributions, you should check whether `pip` is provided or how it should be installed. If none of the previous applies and you don't have it yet, download the script [get-pip.py](https://raw.github.com/pypa/pip/master/contrib/get-pip.py)
+To install **caspo** you should use [pip](http://pip.readthedocs.org/). If you are using Fedora you can use `yum install python-pip`. If you are using Ubuntu you must use `pip` located in the virtual environment. If you have installed some Scientific Python distributions, you should check whether `pip` is provided or how it should be installed. If none of the previous applies and you don't have it yet, download the script [get-pip.py](https://raw.github.com/pypa/pip/master/contrib/get-pip.py)
 ```
 $ python get-pip.py
 ```
