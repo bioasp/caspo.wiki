@@ -3,7 +3,7 @@ Welcome to the **caspo** wiki!
 Here you will find all the required information to install and use **caspo**.
 
 ## Pre-requisites
-Basically, you need to have a Python (>= 2.7) environment working with or able to build, NumPy. Below, we provide instructions for most popular platforms. Also, you may want to try [Enthought Python Distribution (EPD)](https://www.enthought.com), which provide an out-of-the-box Python environment for scientific computing.
+Basically, you need to have a Python (>= 2.7) environment working with or able to build, NumPy. Below, we provide instructions for most popular platforms. Also, you may want to try [Enthought Python Distribution (EPD)](https://www.enthought.com), which provide an _out-of-the-box_ Python environment for scientific computing. In that case, some of the steps below may be omitted depending on the platform and how have you installed EPD.
 
 ### Windows
 * [Python](https://www.python.org/download/releases/2.7.6)
