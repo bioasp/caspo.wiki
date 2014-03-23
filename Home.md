@@ -11,7 +11,8 @@ Install conda using the corresponding [installer](http://conda.pydata.org/minico
 $ conda create -n caspo-env numpy pip
 $ source activate caspo-env
 ```
-and go to [Install](#install)
+and go to [Install](#install). For more details on conda, we refer to their documentation.
+
 ### Windows
 * [Python](https://www.python.org/download/releases/2.7.6)
 * [numpy](http://www.numpy.org/): using the corresponding [pre-built installer](http://www.scipy.org/install.html#individual-binary-and-source-packages)
@@ -39,7 +40,7 @@ $ xcode-select --install
 ```
 
 ## Install
-To install **caspo** you should use [pip](http://pip.readthedocs.org/). If you are using Fedora you can use `yum install python-pip`. If you are using Ubuntu you must use `pip` located in the virtual environment. If you have installed some Scientific Python distributions, you should check whether `pip` is provided or how it should be installed. If none of the previous applies and you don't have it yet, download the script [get-pip.py](https://raw.github.com/pypa/pip/master/contrib/get-pip.py)
+To install **caspo** you should use [pip](http://pip.readthedocs.org/). If you are using Fedora you can use `yum install python-pip`. If you are using Ubuntu you must use `pip` within the created virtual environment. If you have installed some Scientific Python distributions, you should check whether `pip` is provided or how it should be installed. If none of the previous applies and you don't have it yet, download the script [get-pip.py](https://raw.github.com/pypa/pip/master/contrib/get-pip.py)
 ```
 $ python get-pip.py
 ```
