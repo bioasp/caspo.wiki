@@ -45,6 +45,14 @@ Next, you can install **caspo** from GitHub repository by running (you need to h
 ```
 $ pip install git+git://github.com/bioasp/caspo
 ```
+The following dependencies will be automatically downloaded and installed accordingly:
+* [numpy](http://www.numpy.org/)
+* [networkx](http://networkx.github.io/)
+* [pyparsing](http://pyparsing.wikispaces.com/)
+* [pydot](https://code.google.com/p/pydot/)
+* [zope.component](https://pypi.python.org/pypi/zope.component/4.2.1)
+* [zope.interface](https://pypi.python.org/pypi/zope.interface/4.1.1)
+* [pyzcasp](https://pypi.python.org/pypi/pyzcasp)
 
 ## Usage
 Once **caspo** is installed, you will have the `caspo` command-line tool on your system PATH:
