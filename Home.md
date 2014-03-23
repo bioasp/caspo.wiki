@@ -1,6 +1,4 @@
-Welcome to the **caspo** wiki!
-
-Here you will find all the required information to install and use **caspo**.
+Here you will find all the required information to install and use **caspo**. If you find any issue, please report it [here](https://github.com/bioasp/caspo/issues).
 
 ## Pre-requisites
 Basically, you need to have a Python (2.7.x) environment working with or able to build, NumPy. Below, we provide instructions for most popular platforms. Also, you may want to try some of the [Scientific Python distributions](http://www.scipy.org/install.html#scientific-python-distributions), which provide _out-of-the-box_ Python environments for scientific computing. In that case, some of the steps below may be omitted depending on the platform and what distribution have you installed.
@@ -86,11 +84,11 @@ The _runtime_ requirements depends on which subcommands you are interested on. N
 
 * [clingo >= 4.3.0 (with Lua)](https://sourceforge.net/projects/potassco/files/clingo/)
 * [gringo >= 4.3.0](https://sourceforge.net/projects/potassco/files/gringo/)
-* [hclasp](https://sourceforge.net/projects/potassco/files/hclasp/)
+* [clasp >= 3.0.2](https://sourceforge.net/projects/potassco/files/clasp/)
 
-Note that both, `gringo` and `clingo` are available in [Debian](http://www.debian.org), [Ubuntu](http://www.ubuntu.com), [Arch Linux (AUR)](https://aur.archlinux.org/) and [Mac OS X (homebrew)](http://brew.sh/). Moreover, depending on your system, pre-compiled binaries might be available in the links above.
+Note that depending on your system, pre-compiled binaries might be available in the links above.
 
-By default **caspo** subcommands will look for either `clingo`, `gringo` or `hclasp` on the system PATH, hence before running **caspo** you should check for the following:
+By default **caspo** subcommands will look for either _clingo_, _gringo_ or _clasp_ in the system PATH, hence before running **caspo** you should check for the following:
 ```
 $ clingo --version
 clingo version 4.3.0
@@ -110,19 +108,19 @@ License GPLv2+: GNU GPL version 2 or later <http://gnu.org/licenses/gpl.html>
 clasp is free software: you are free to change and redistribute it.
 There is NO WARRANTY, to the extent permitted by law.
 ```
-Alternatively, if `clingo` is not available on the system PATH you need to use the corresponding subcommand with `--clingo PATH-TO-CLINGO-BIN` (analogously with `--gringo` and `--hclasp`). Run `caspo {cmd} --help` or follow the links below for more details on the arguments for each subcommand.
+Alternatively, if _clingo_ is not available in the system PATH you need to use the corresponding subcommand with `--clingo PATH-TO-CLINGO-BIN` (analogously with `--gringo` and `--clasp`). Run `caspo {cmd} --help` or follow the links below for more details on the arguments for each subcommand.
 
 In order to test that **caspo** is fully functional, you can run the special subcommand `test` using different test cases:
 ```
 $ caspo test --help
-usage: caspo test [-h] [--clingo C] [--gringo G] [--hclasp H]
+usage: caspo test [-h] [--clingo C] [--gringo G] [--clasp C]
                   [--testcase {Toy,LiverToy,LiverDREAM,ExtLiver}]
 
 optional arguments:
   -h, --help            show this help message and exit
   --clingo C            clingo solver binary (Default to 'clingo')
   --gringo G            gringo grounder binary (Default to 'gringo')
-  --hclasp H            hclasp solver binary (Default to 'hclasp')
+  --clasp C             clasp solver binary (Default to 'clasp')
   --testcase {Toy,LiverToy,LiverDREAM,ExtLiver} testcase name
 ```
 If no test case is provided the _Toy_ test case is used:
@@ -135,18 +133,18 @@ Copying files for running tests:
 	Phospho-proteomics dataset: dataset.csv
 	Intervention scenarios: scenarios.csv
 
-Running caspo learn...
+$ caspo --out out learn out/pkn.sif out/dataset.csv 10 --fit 0.1 --size 5
 
 Wrote out/networks.csv
 
-Running caspo control...
+$ caspo --out out control out/networks.csv out/scenarios.csv
 
 Wrote out/strategies.csv
 
-Running caspo analyze...
+$ caspo --out out analyze --networks out/networks.csv --midas out/dataset.csv 10 --strategies out/strategies.csv
 
 Wrote out/networks-stats.csv
-Wrote out/networks-mse.csv
+Wrote out/networks-mse-len.csv
 
 Searching input-output behaviors... 3 behaviors have been found over 5 logical networks.
 
@@ -165,11 +163,11 @@ Weighted MSE: 0.1100
 Core predictions: 87.50%
 Total intervention strategies: 3
 
-Running caspo design...
+$ caspo --out out design out/behaviors.csv out/dataset.csv
 
 Wrote out/opt-design.csv
 
-Running caspo visualize...
+$ caspo --out out visualize --pkn out/pkn.sif --networks out/networks.csv --midas out/dataset.csv --strategies out/strategies.csv --union
 
 Wrote out/pkn.dot
 Wrote out/network-1.dot to out/network-5.dot
@@ -196,7 +194,7 @@ on the result from `clingo --version`.
 In order to run `caspo control`, you need to install:
 
 * [gringo >= 4.3.0](https://sourceforge.net/projects/potassco/files/gringo/)
-* [hclasp](https://sourceforge.net/projects/potassco/files/hclasp/)
+* [clasp >= 3.0.2](https://sourceforge.net/projects/potassco/files/clasp/)
 
 ### More details about caspo subcommands
 * [learn](caspo-learn)
