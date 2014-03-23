@@ -3,19 +3,21 @@ Welcome to the **caspo** wiki!
 Here you will find all the required information to install and use **caspo**.
 
 ## Pre-requisites
+Basically, you need to have a Python (<= 2.7) environment working with or able to build, NumPy. Below, we provide instructions for most popular platforms. Also, you may want to try [Enthought Python Distribution (EPD)](https://www.enthought.com), which provide an out-of-the-box Python environment for scientific computing.
+
 ### Windows
 * [Python](https://www.python.org/download/releases/2.7.6)
 * [numpy](http://www.numpy.org/): using the corresponding [pre-built installer] (http://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy)
 
-You may want to add `C:\Python27` and `C:\Python27\Scripts` to the system PATH. Also, you may want to check out [Enthought Python Distribution (EPD)](https://www.enthought.com).
+You may want to add `C:\Python27` and `C:\Python27\Scripts` to the system PATH.
 
 ### Ubuntu
-Due to version conflicts (on the python package zope.interface), it is mandatory to use a [virtual environment](http://www.virtualenv.org/) in Ubuntu.
+Due to version conflicts (on the python package zope.interface), it is mandatory to use a [virtual environment](http://www.virtualenv.org/) in Ubuntu. Note you can skip this if you are using EPD which works as a virtual environment by itself.
 ```
 $ apt-get install python-dev python-pip python-virtualenv
 $ virtualenv caspo-env
 ```
-Next, you need to make sure of using always `python` or `pip` located in `caspo-env/bin/`
+Next, you need to make sure of using always `python` or `pip` located in `/path-to/caspo-env/bin/`
 
 ### Fedora
 ```
@@ -34,7 +36,7 @@ The easiest way to install **caspo** is by using [pip](http://pip.readthedocs.or
 ```
 $ python get-pip.py
 ```
-If you are using Fedora you can use `yum install python-pip`. If you are using Ubuntu you must use `pip` located in the virtual environment.
+If you are using Fedora you can use `yum install python-pip`. If you are using Ubuntu you must use `pip` located in the virtual environment. If you are using EPD `pip` is provided.
 
 If you have installed a version of **caspo** previous to series 2, we strongly recommend you to uninstall it first. You may do this by running:
 ```
