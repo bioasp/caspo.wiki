@@ -3,7 +3,7 @@ Welcome to the **caspo** wiki!
 Here you will find all the required information to install and use **caspo**.
 
 ## Pre-requisites
-Basically, you need to have a Python (2.7.x) environment working with or able to build, NumPy. Below, we provide instructions for most popular platforms. Also, you may want to try [Enthought Python Distribution (EPD)](https://www.enthought.com), which provide an _out-of-the-box_ Python environment for scientific computing. In that case, some of the steps below may be omitted depending on the platform and how have you installed EPD.
+Basically, you need to have a Python (2.7.x) environment working with or able to build, NumPy. Below, we provide instructions for most popular platforms. Also, you may want to try [Scientific Python distributions](http://www.scipy.org/install.html#scientific-python-distributions), which provide _out-of-the-box_ Python environments for scientific computing. In that case, some of the steps below may be omitted depending on the platform and what distribution have you installed.
 
 ### Windows
 * [Python](https://www.python.org/download/releases/2.7.6)
@@ -12,7 +12,7 @@ Basically, you need to have a Python (2.7.x) environment working with or able to
 You may want to add `C:\Python27` and `C:\Python27\Scripts` to the system PATH.
 
 ### Ubuntu
-Due to version conflicts (on the python package zope.interface), it is mandatory to use a [virtual environment](http://www.virtualenv.org/) in Ubuntu. Note you can skip this if you are using EPD which works as a virtual environment by itself.
+Due to version conflicts (on the python package zope.interface), it is mandatory to use a [virtual environment](http://www.virtualenv.org/) in Ubuntu.
 ```
 $ apt-get install python-dev python-pip python-virtualenv
 $ virtualenv caspo-env
@@ -32,7 +32,7 @@ $ xcode-select --install
 ```
 
 ## Install
-The easiest way to install **caspo** is by using [pip](http://pip.readthedocs.org/). If you are using Fedora you can use `yum install python-pip`. If you are using Ubuntu you must use `pip` located in the virtual environment. If you have installed EPD, `pip` should be available. If none of the previous applies and you don't have it yet, download the script [get-pip.py](https://raw.github.com/pypa/pip/master/contrib/get-pip.py)
+The easiest way to install **caspo** is by using [pip](http://pip.readthedocs.org/). If you are using Fedora you can use `yum install python-pip`. If you are using Ubuntu you must use `pip` located in the virtual environment. If you have installed some Scientific Python distribution, you should check whether `pip` is provided or an alternative package manager should be used. If none of the previous applies and you don't have it yet, download the script [get-pip.py](https://raw.github.com/pypa/pip/master/contrib/get-pip.py)
 ```
 $ python get-pip.py
 ```
