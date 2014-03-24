@@ -47,9 +47,9 @@ If you have installed a version of **caspo** previous to series 2, we strongly r
 ```
 $ pip uninstall caspo
 ```
-Next, you can install **caspo** from GitHub repository by running (you need to have `git` installed, not release in pypi yet):
+Next, you can install **caspo** by running:
 ```
-$ pip install git+git://github.com/bioasp/caspo
+$ pip install caspo
 ```
 The following dependencies will be automatically downloaded and installed accordingly:
 * [numpy](http://www.numpy.org/)
