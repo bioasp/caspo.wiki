@@ -36,6 +36,7 @@ $ yum install python-devel
 ```
 $ xcode-select --install
 ```
+If you are not using any of the Scientific Python distributions, you may want to try [ScipySuperpack](http://fonnesbeck.github.io/ScipySuperpack/)
 
 ## Install
 To install **caspo** you should use [pip](http://pip.readthedocs.org/). If you are using Fedora you can use `yum install python-pip`. If you are using Ubuntu you must use `pip` within the created virtual environment. If you have installed some Scientific Python distribution, you should check whether `pip` is provided or how it should be installed. If none of the previous applies and you don't have it yet, download the script [get-pip.py](https://raw.github.com/pypa/pip/master/contrib/get-pip.py)
