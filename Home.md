@@ -43,11 +43,6 @@ To install **caspo** you should use [pip](http://pip.readthedocs.org/). If you a
 ```
 $ python get-pip.py
 ```
-
-If you have installed a version of **caspo** previous to series 2, we strongly recommend you to uninstall it first. You may do this by running:
-```
-$ pip uninstall caspo
-```
 Next, you can install **caspo** by running:
 ```
 $ pip install caspo
