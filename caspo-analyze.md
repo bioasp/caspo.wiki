@@ -4,7 +4,7 @@ You can ask for help on `caspo analyze` using:
 ```
 $ caspo analyze --help
 usage: caspo analyze [-h] [--clingo C] [--networks N] [--midas M T]
-                     [--strategies S]
+                     [--strategies S] [--networks-stats]
 
 optional arguments:
   -h, --help        show this help message and exit
