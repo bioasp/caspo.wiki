@@ -9,7 +9,7 @@ You can ask for help on `caspo learn` using:
 ```
 $ caspo learn --help
 usage: caspo learn [-h] [--clingo C] [--fit F] [--size S] [--factor D]
-                   [--discretization T]
+                   [--discretization T] [--length L]
                    pkn midas time
 
 positional arguments:
