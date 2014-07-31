@@ -12,6 +12,8 @@ optional arguments:
   --networks N    logical networks in CSV format
   --midas M T     experimental dataset in MIDAS file and time-point
   --strategies S  intervention stratgies in CSV format
+  --networks-stats  compute mutually inclusive/exclusive modules and MSE for
+                    each logical network (Default to False)
 ```
 
 Next, we show the execution of the `caspo analyze` for our toy example. Let us briefly describe the output files from this subcommand.
@@ -25,7 +27,7 @@ Next, we show the execution of the `caspo analyze` for our toy example. Let us b
 * `summary.txt`: a summary as printed in the terminal.
 
 ```
-$ caspo analyze --networks out/networks.csv --midas dataset.csv 10
+$ caspo analyze --networks out/networks.csv --midas dataset.csv 10 --networks-stats
 Running caspo analyze...
 
 Wrote out/networks-stats.csv
