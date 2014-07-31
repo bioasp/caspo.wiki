@@ -7,11 +7,11 @@ usage: caspo analyze [-h] [--clingo C] [--networks N] [--midas M T]
                      [--strategies S]
 
 optional arguments:
-  -h, --help      show this help message and exit
-  --clingo C      clingo solver binary (Default to 'clingo')
-  --networks N    logical networks in CSV format
-  --midas M T     experimental dataset in MIDAS file and time-point
-  --strategies S  intervention stratgies in CSV format
+  -h, --help        show this help message and exit
+  --clingo C        clingo solver binary (Default to 'clingo')
+  --networks N      logical networks in CSV format
+  --midas M T       experimental dataset in MIDAS file and time-point
+  --strategies S    intervention stratgies in CSV format
   --networks-stats  compute mutually inclusive/exclusive modules and MSE for
                     each logical network (Default to False)
 ```
