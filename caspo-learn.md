@@ -25,6 +25,8 @@ optional arguments:
   --factor D          discretization over [0,D] (Default to 100)
   --discretization T  discretization function: round, floor, ceil (Default to
                       round)
+  --length L          max length for conjunctions (hyperedges) (Default to 0;
+                      unbounded)
 ```
 
 Next, we show the execution of `caspo learn` for our toy example. In this case, we use `--fit 0.1 --size 5` in order to enumerate all (nearly) optimal Boolean logic models with a tolerance of 10% over the fitness and 5 over the size. The only output in this case is a CSV file, namely, `networks.csv` describing all logical networks found during enumeration with ASP. The first row or header of this file contains all possible (signed) directed hyperedges for the given PKN. It is worth recalling that, we interpret a (signed) directed hyperedge as the conjunction of its source (signed) nodes acting over the target node. Furthermore, we interpret several hyperedges with the same target node as the disjunction of the corresponding conjunctions of their sources nodes. For example, if the PKN contains edges `(a,c,1)` and `(b,c,-1)`, then the header will have columns `a=c`, `!b=c` and `a+!b=c`. Next, each row in the file describes a different logical network by specifying which hyperedges are present, and which ones are absent.
