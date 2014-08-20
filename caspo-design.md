@@ -5,19 +5,22 @@ You can ask for help on `caspo design` using:
 ```
 $ caspo design --help
 usage: caspo design [-h] [--clingo C] [--stimuli S] [--inhibitors I]
-                    [--experiments E]
+                    [--nexp E] [--list L] [--relax]
                     networks midas
 
 positional arguments:
-  networks         logical networks in CSV format
-  midas            experimental dataset in MIDAS file
+  networks        logical networks in CSV format
+  midas           experimental dataset in MIDAS file
 
 optional arguments:
-  -h, --help       show this help message and exit
-  --clingo C       clingo solver binary (Default to 'clingo')
-  --stimuli S      maximum number of stimuli per experiment
-  --inhibitors I   maximum number of inhibitors per experiment
-  --experiments E  maximum number of experiments (Default to 20)
+  -h, --help      show this help message and exit
+  --clingo C      clingo solver binary (Default to 'clingo')
+  --stimuli S     maximum number of stimuli per experiment
+  --inhibitors I  maximum number of inhibitors per experiment
+  --nexp E        maximum number of experiments (Default to 10)
+  --list L        list of possible experiments
+  --relax         relax constraint about pairwise discrimination (Default to
+                  False)
 ```
 
 Next, we show the execution of `caspo design` for our toy example. In this case, we use `--stimuli 3 --inhibitors 2` in order to restrict the experimental design to experiments having at most, 3 stimuli and 2 inhibitors. The only output in this case is a CSV file, namely, `opt-design-0.csv` describing all experimental conditions in the optimal experimental design found. Columns represent either stimuli or inhibitors, and rows or lines specify whether the corresponding species is clamped (1) or not (0) in that experimental condition. 
