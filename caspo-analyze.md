@@ -24,6 +24,7 @@ Next, we show the execution of the `caspo analyze` for our toy example. Let us b
 * `behaviors-mse-len.csv`: two additional columns to the file `behaviors.csv` with the corresponding MSE and number of Boolean logic models for each input-output behavior.
 * `variances.csv`: the variance for each output prediction over all behaviors.
 * `core.csv`: experimental conditions for which all behaviors agree on the given response.
+* `strategies-stats.csv`: frequency of each logical intervention and mutually exclusive/inclusive pairs.
 * `summary.txt`: a summary as printed in the terminal.
 
 ```
@@ -34,12 +35,13 @@ Wrote out/networks-stats.csv
 Wrote out/networks-mse-len.csv
 
 Searching input-output behaviors... \
-            3 behaviors have been found over 5 logical networks.
+                3 behaviors have been found over 5 logical networks.
 
 Wrote out/behaviors.csv
 Wrote out/behaviors-mse-len.csv
 Wrote out/variances.csv
 Wrote out/core.csv
+Wrote out/strategies-stats.csv
 Wrote out/summary.txt
 
 caspo analytics summary
@@ -48,4 +50,5 @@ Total Boolean logic networks: 5
 Total I/O Boolean logic behaviors: 3
 Weighted MSE: 0.1100
 Core predictions: 87.50%
+Total intervention strategies: 3
 ```
