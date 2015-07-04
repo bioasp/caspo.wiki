@@ -137,12 +137,14 @@ $ caspo --out out control out/networks.csv out/scenarios.csv
 
 Wrote out/strategies.csv
 
-$ caspo --out out analyze --networks out/networks.csv --midas out/dataset.csv 10 --strategies out/strategies.csv
+$ caspo --out out analyze --networks out/networks.csv\
+        --midas out/dataset.csv 10 --strategies out/strategies.csv
 
 Wrote out/networks-stats.csv
 Wrote out/networks-mse-len.csv
 
-Searching input-output behaviors... 3 behaviors have been found over 5 logical networks.
+Searching input-output behaviors...\ 
+               3 behaviors have been found over 5 logical networks.
 
 Wrote out/behaviors.csv
 Wrote out/behaviors-mse-len.csv
@@ -164,7 +166,9 @@ $ caspo --out out design out/behaviors.csv out/dataset.csv
 Wrote out/opt-design-0.csv
 Wrote out/opt-design-0-diffs.csv
 
-$ caspo --out out visualize --pkn out/pkn.sif --networks out/networks.csv --midas out/dataset.csv --strategies out/strategies.csv --union
+$ caspo --out out visualize --pkn out/pkn.sif\
+        --networks out/networks.csv --midas out/dataset.csv\
+        --strategies out/strategies.csv --union
 
 Wrote out/pkn.dot
 Wrote out/network-1.dot to out/network-5.dot
