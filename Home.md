@@ -76,49 +76,49 @@ caspo subcommands:
 
   {control,visualize,design,learn,test,analyze}
 ```
-The _runtime_ requirements depends on which subcommands you are interested on. Nevertheless, the recommended setup to cover all available subcommands would be to install:
 
-* [clingo >= 4.3.0 (with Lua)](https://sourceforge.net/projects/potassco/files/clingo/)
-* [gringo >= 4.3.0](https://sourceforge.net/projects/potassco/files/gringo/)
-* [clasp >= 3.0.2](https://sourceforge.net/projects/potassco/files/clasp/)
+The _runtime_ requirement to cover all available subcommands would be to install:
 
-Note that depending on your system, pre-compiled binaries might be available in the links above.
+* [clingo >= 4.5.0 (with Lua)](https://sourceforge.net/projects/potassco/files/clingo/)
 
-By default **caspo** subcommands will look for either _clingo_, _gringo_ or _clasp_ in the system PATH, hence before running **caspo** you should check for the following:
+Note that depending on your system, pre-compiled binaries might be available in the link above.
+
+By default **caspo** subcommands will look for _clingo_ in the system PATH, hence before running **caspo** you should check for the following:
+
 ```
 $ clingo --version
-clingo version 4.3.0
+clingo version 4.5.0
 Address model: 64-bit
 
-libgringo version 4.3.0
-Configuration: with Python 2.7.5, with Lua 5.2.3
+libgringo version 4.5.0
+Configuration: with Python 2.7.9, with Lua 5.2.3
 Copyright (C) Roland Kaminski
 License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>
 Gringo is free software: you are free to change and redistribute it.
 There is NO WARRANTY, to the extent permitted by law.
 
-libclasp version 3.0.1
-Configuration: WITH_THREADS=1 (Intel TBB version 4.0)
+libclasp version 3.1.2
+Configuration: WITH_THREADS=1 (Intel TBB version 4.3)
 Copyright (C) Benjamin Kaufmann
 License GPLv2+: GNU GPL version 2 or later <http://gnu.org/licenses/gpl.html>
 clasp is free software: you are free to change and redistribute it.
 There is NO WARRANTY, to the extent permitted by law.
 ```
-Alternatively, if _clingo_ is not available in the system PATH you need to use the corresponding subcommand with `--clingo PATH-TO-CLINGO-BIN` (analogously with `--gringo` and `--clasp`). Run `caspo {cmd} --help` or follow the links below for more details on the arguments for each subcommand.
+
+Alternatively, if _clingo_ is not available in the system PATH you need to use the corresponding subcommand with `--clingo PATH-TO-CLINGO-BIN`. Run `caspo {cmd} --help` or follow the links below for more details on the arguments for each subcommand.
 
 In order to test that **caspo** is fully functional, you can run the special subcommand `test` using different test cases:
 ```
 $ caspo test --help
-usage: caspo test [-h] [--clingo C] [--gringo G] [--clasp C]
+usage: caspo test [-h] [--clingo C]
                   [--testcase {Toy,LiverToy,LiverDREAM,ExtLiver}]
 
 optional arguments:
   -h, --help            show this help message and exit
   --clingo C            clingo solver binary (Default to 'clingo')
-  --gringo G            gringo grounder binary (Default to 'gringo')
-  --clasp C             clasp solver binary (Default to 'clasp')
   --testcase {Toy,LiverToy,LiverDREAM,ExtLiver} testcase name
 ```
+
 If no test case is provided the _Toy_ test case is used:
 ```
 $ caspo test
@@ -161,7 +161,8 @@ Total intervention strategies: 3
 
 $ caspo --out out design out/behaviors.csv out/dataset.csv
 
-Wrote out/opt-design.csv
+Wrote out/opt-design-0.csv
+Wrote out/opt-design-0-diffs.csv
 
 $ caspo --out out visualize --pkn out/pkn.sif --networks out/networks.csv --midas out/dataset.csv --strategies out/strategies.csv --union
 
@@ -170,11 +171,12 @@ Wrote out/network-1.dot to out/network-5.dot
 Wrote out/networks-union.dot
 Wrote out/strategies.dot
 ```
+
 Once the test has finished, you will find all the resulting files in the output directory.
 
-For either `caspo learn` or `caspo analyze` you only need to install:
+For either `caspo learn`, `caspo control`, or `caspo analyze` you need to install:
 
-* [clingo >= 4.3.0](https://sourceforge.net/projects/potassco/files/clingo/)
+* [clingo >= 4.5.0](https://sourceforge.net/projects/potassco/files/clingo/)
 
 If you are planning to run `caspo design`, then you need to make sure that `clingo` is installed with support for `Lua` scripting language.
 
@@ -182,15 +184,10 @@ If you are planning to run `caspo design`, then you need to make sure that `clin
 
 You can make sure of this by looking for:
 ```
-libgringo version 4.3.0
-Configuration: with Python 2.7.5, with Lua 5.2.3
+libgringo version 4.5.0
+Configuration: with Python 2.7.9, with Lua 5.2.3
 ```
 on the result from `clingo --version`.
-
-In order to run `caspo control`, you need to install:
-
-* [gringo >= 4.3.0](https://sourceforge.net/projects/potassco/files/gringo/)
-* [clasp >= 3.0.2](https://sourceforge.net/projects/potassco/files/clasp/)
 
 ### More details about caspo subcommands
 * [learn](caspo-learn)
