@@ -23,7 +23,7 @@ optional arguments:
                   False)
 ```
 
-Next, we show the execution of `caspo design` for our toy example. In this case, we use `--stimuli 3 --inhibitors 2` in order to restrict the experimental design to experiments having at most, 3 stimuli and 2 inhibitors. The only output in this case is a CSV file, namely, `opt-design-0.csv` describing all experimental conditions in the optimal experimental design found. Columns represent either stimuli or inhibitors, and rows or lines specify whether the corresponding species is clamped (1) or not (0) in that experimental condition. 
+Next, we show the execution of `caspo design` for our toy example. In this case, we use `--stimuli 3 --inhibitors 2` in order to restrict the experimental design to experiments having at most, 3 stimuli and 2 inhibitors. The outputs in this case are two CSV files, namely, `opt-design-i.csv` describing all experimental conditions in the optimal experimental design found, and `opt-design-i-diffs.csv` describing the generated pairwise differences. Columns represent either stimuli or inhibitors, and rows or lines specify whether the corresponding species is clamped (1) or not (0) in that experimental condition. 
 
 ```
 $ caspo design out/behaviors.csv dataset.csv --stimuli 3 --inhibitors 2
