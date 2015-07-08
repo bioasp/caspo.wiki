@@ -30,4 +30,5 @@ $ caspo design out/behaviors.csv dataset.csv --stimuli 3 --inhibitors 2
 Running caspo design...
 
 Wrote out/opt-design-0.csv
+Wrote out/opt-design-0-diffs.csv
 ```
