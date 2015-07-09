@@ -164,7 +164,6 @@ Total intervention strategies: 3
 $ caspo --out out design out/behaviors.csv out/dataset.csv
 
 Wrote out/opt-design-0.csv
-Wrote out/opt-design-0-diffs.csv
 
 $ caspo --out out visualize --pkn out/pkn.sif \
         --networks out/networks.csv --midas out/dataset.csv \
