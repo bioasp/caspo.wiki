@@ -79,7 +79,7 @@ caspo subcommands:
 
 The _runtime_ requirement to cover all available subcommands would be to install:
 
-* [clingo >= 4.5.0 (with Lua)](https://sourceforge.net/projects/potassco/files/clingo/)
+* [clingo >= 4.5.2 (with Lua)](https://sourceforge.net/projects/potassco/files/clingo/)
 
 Note that depending on your system, pre-compiled binaries might be available in the link above.
 
@@ -87,17 +87,17 @@ By default **caspo** subcommands will look for _clingo_ in the system PATH, henc
 
 ```
 $ clingo --version
-clingo version 4.5.0
+clingo version 4.5.2
 Address model: 64-bit
 
-libgringo version 4.5.0
-Configuration: with Python 2.7.9, with Lua 5.2.3
+libgringo version 4.5.2
+Configuration: with Python 2.7.6, with Lua 5.2.3
 Copyright (C) Roland Kaminski
 License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>
 Gringo is free software: you are free to change and redistribute it.
 There is NO WARRANTY, to the extent permitted by law.
 
-libclasp version 3.1.2
+libclasp version 3.1.3
 Configuration: WITH_THREADS=1 (Intel TBB version 4.3)
 Copyright (C) Benjamin Kaufmann
 License GPLv2+: GNU GPL version 2 or later <http://gnu.org/licenses/gpl.html>
@@ -179,7 +179,7 @@ Once the test has finished, you will find all the resulting files in the output 
 
 For either `caspo learn`, `caspo control`, or `caspo analyze` you need to install:
 
-* [clingo >= 4.5.0](https://sourceforge.net/projects/potassco/files/clingo/)
+* [clingo >= 4.5.2](https://sourceforge.net/projects/potassco/files/clingo/)
 
 If you are planning to run `caspo design`, then you need to make sure that `clingo` is installed with support for `Lua` scripting language.
 
@@ -187,7 +187,7 @@ If you are planning to run `caspo design`, then you need to make sure that `clin
 
 You can make sure of this by looking for:
 ```
-libgringo version 4.5.0
+libgringo version 4.5.2
 Configuration: with Python 2.7.9, with Lua 5.2.3
 ```
 on the result from `clingo --version`.
